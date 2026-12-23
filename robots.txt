@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ajay-pujari.github.io/sitemap.xml
+Sitemap: https://ajay-pujari.github.io/PORTFOLIO/sitemap.xml

@@ -155,32 +155,41 @@ Fonts are self-hosted in `assets/fonts/`; update the `@font-face` rules only if 
 
 ---
 
-## ⚠️ Before you publish: set the real URL
+## Live URL & custom domain
 
-The canonical and social URLs currently point to a placeholder deploy target:
+The site is published from `https://github.com/Ajay-Pujari/PORTFOLIO` as a GitHub Pages **project site**:
 
 ```text
-https://ajay-pujari.github.io/
+https://ajay-pujari.github.io/PORTFOLIO/
 ```
 
-If the site will live somewhere else (for example `https://ajay.github.io/portfolio/` or a custom domain), update **all** of these:
+Those URLs are what the `<link rel="canonical">`, `og:url`, `og:image`, `twitter:image`, JSON-LD `url`/`image`, `robots.txt` and `sitemap.xml` point to, and `404.html` loads its assets from `/PORTFOLIO/…`.
 
-1. `<link rel="canonical">`, `og:url`, `og:image`, `twitter:image` and the JSON-LD `url`, `image`, `sameAs` in the `<head>` of `index.html`.
+If you later rename the repository to `Ajay-Pujari.github.io` (a user site served at the root) or attach a custom domain, update **all** of these:
+
+1. `<link rel="canonical">`, `og:url`, `og:image`, `twitter:image` and the JSON-LD `url`, `image` in the `<head>` of `index.html`.
 2. `Sitemap:` in `robots.txt`.
 3. `<loc>` in `sitemap.xml`.
-
-Relative asset paths already work on any path, including GitHub Pages project sites.
+4. The `/PORTFOLIO/` paths in `404.html`.
 
 ---
 
 ## Deploying to GitHub Pages
 
-1. Create a repository — either `Ajay-Pujari.github.io` (serves at the root) or any name such as `portfolio` (serves at `https://ajay-pujari.github.io/portfolio/`).
-2. Upload **the contents** of this folder to the repository root (keep `assets/` beside `index.html`, and keep `.nojekyll`).
-3. On GitHub: **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `(root)` → Save**.
-4. Wait for the Pages build, then hard-refresh the URL. If you used a project path, apply the URL updates above.
+The repository already exists and `main` is connected. One-time setup:
 
-No GitHub Actions workflow is required. The site is entirely static.
+1. On GitHub: **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `(root)` → Save**.
+2. Wait 1–2 minutes for the Pages build, then open `https://ajay-pujari.github.io/PORTFOLIO/` and hard-refresh (`Ctrl+F5`).
+
+Every later update is just:
+
+```powershell
+git add -A
+git commit -m "Update portfolio"
+git push
+```
+
+Pages rebuilds automatically on each push to `main`. No GitHub Actions workflow file is required — the site is entirely static and `.nojekyll` keeps the `assets/` folder untouched.
 
 ---
 
@@ -196,7 +205,7 @@ Everything below was missing, unpublished or unverified at the time of the last 
 - [ ] **Other public repos** — `Chat-Bot`, `Email-Automation`, `UniversityAdmissionProcessingCenter`, `hospital-readmission-risk-predictor`. Add them only if you want them shown (and only with details their files/READMEs support).
 - [ ] **Résumé PDF** — replace it if you want the document to drop SSC and the older project list and include the four languages.
 - [ ] **Awards, outcomes and publications** — only participation is verified for the GenAI Open Agent Hackathon and Scaler × Flow India Runs on Voice Grand Finale; no awards, rankings or outcomes are claimed. Add them only with evidence.
-- [ ] **Final domain** — see the URL section above.
+- [ ] **Final domain** — if you attach a custom domain or rename the repo to `Ajay-Pujari.github.io`, update the URLs listed under "Live URL & custom domain" in README.
 - [ ] **Credential wallet counts** — Credly (10 badges) and Accredible (3 credentials) were re-checked on 23 Dec 2026; re-check before publishing if more credentials are added.
 - [ ] **Contact form delivery** — not applicable today (it opens the visitor's email app via `mailto:`). If you later want server-side delivery, add a form endpoint and update the submit handler.
 

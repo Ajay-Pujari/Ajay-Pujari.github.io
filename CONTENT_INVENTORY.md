@@ -132,7 +132,7 @@ Wallet counts shown on the page: **Credly 10 badges** (9 Credly + 1 emulated Ora
 | Awards, outcomes, publications | Participation in the two events above is verified; no awards or outcomes are claimed. No awards/publications section is present. |
 | Phone number | Present in the résumé PDF, not displayed on the public page. |
 | Insurance model metrics | Omitted from the public card; repo README reports 78% test accuracy and 0.75 ROC-AUC on synthetic data, so the site describes the pipeline and its synthetic-data limitation instead. |
-| Canonical production URL | Set to `https://ajay-pujari.github.io/` as a deploy-target placeholder; documented in README for update if the final GitHub Pages URL differs. |
+| Canonical production URL | `https://ajay-pujari.github.io/PORTFOLIO/` — GitHub Pages project site for `github.com/Ajay-Pujari/PORTFOLIO`; mirrored in canonical, OG/Twitter, JSON-LD, `robots.txt`, `sitemap.xml` and `/PORTFOLIO/` paths in `404.html`. |
 | Contact form delivery | `mailto:` only; no backend. |
 
 ## 8. Design direction (this pass)
