@@ -157,29 +157,25 @@ Fonts are self-hosted in `assets/fonts/`; update the `@font-face` rules only if 
 
 ## Live URL & custom domain
 
-The site is published from `https://github.com/Ajay-Pujari/PORTFOLIO` as a GitHub Pages **project site**:
+Published from `https://github.com/Ajay-Pujari/Ajay-Pujari.github.io` — the special **user site** repository name that GitHub Pages serves at the root:
 
 ```text
-https://ajay-pujari.github.io/PORTFOLIO/
+https://ajay-pujari.github.io/
 ```
 
-Those URLs are what the `<link rel="canonical">`, `og:url`, `og:image`, `twitter:image`, JSON-LD `url`/`image`, `robots.txt` and `sitemap.xml` point to, and `404.html` loads its assets from `/PORTFOLIO/…`.
+The `<link rel="canonical">`, `og:url`, `og:image`, `twitter:image`, JSON-LD `url`/`image`, `robots.txt` and `sitemap.xml` all point to that URL, and `404.html` loads its assets from `/assets/…` with a link back to `/`.
 
-If you later rename the repository to `Ajay-Pujari.github.io` (a user site served at the root) or attach a custom domain, update **all** of these:
-
-1. `<link rel="canonical">`, `og:url`, `og:image`, `twitter:image` and the JSON-LD `url`, `image` in the `<head>` of `index.html`.
-2. `Sitemap:` in `robots.txt`.
-3. `<loc>` in `sitemap.xml`.
-4. The `/PORTFOLIO/` paths in `404.html`.
+If you later attach a custom domain (Settings → Pages → Custom domain), update those same URLs to the new domain. Renaming the repository would change the site URL.
 
 ---
 
 ## Deploying to GitHub Pages
 
-The repository already exists and `main` is connected. One-time setup:
+Already set up: `Ajay-Pujari/Ajay-Pujari.github.io` has Pages enabled with **Deploy from a branch → `main` / `(root)`**. One-time setup for reference:
 
-1. On GitHub: **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `(root)` → Save**.
-2. Wait 1–2 minutes for the Pages build, then open `https://ajay-pujari.github.io/PORTFOLIO/` and hard-refresh (`Ctrl+F5`).
+1. Repository name must be exactly `Ajay-Pujari.github.io` for the site to live at `https://ajay-pujari.github.io/`.
+2. On GitHub: **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `(root)` → Save**.
+3. Wait 1–2 minutes for the Pages build, then open `https://ajay-pujari.github.io/` and hard-refresh (`Ctrl+F5`).
 
 Every later update is just:
 
@@ -205,7 +201,7 @@ Everything below was missing, unpublished or unverified at the time of the last 
 - [ ] **Other public repos** — `Chat-Bot`, `Email-Automation`, `UniversityAdmissionProcessingCenter`, `hospital-readmission-risk-predictor`. Add them only if you want them shown (and only with details their files/READMEs support).
 - [ ] **Résumé PDF** — replace it if you want the document to drop SSC and the older project list and include the four languages.
 - [ ] **Awards, outcomes and publications** — only participation is verified for the GenAI Open Agent Hackathon and Scaler × Flow India Runs on Voice Grand Finale; no awards, rankings or outcomes are claimed. Add them only with evidence.
-- [ ] **Final domain** — if you attach a custom domain or rename the repo to `Ajay-Pujari.github.io`, update the URLs listed under "Live URL & custom domain" in README.
+- [ ] **Final domain** — if you attach a custom domain, update the URLs listed under "Live URL & custom domain" in README.
 - [ ] **Credential wallet counts** — Credly (10 badges) and Accredible (3 credentials) were re-checked on 23 Dec 2026; re-check before publishing if more credentials are added.
 - [ ] **Contact form delivery** — not applicable today (it opens the visitor's email app via `mailto:`). If you later want server-side delivery, add a form endpoint and update the submit handler.
 
@@ -223,7 +219,7 @@ Phone number: present in the résumé PDF, intentionally **not** printed anywher
 - No third-party requests, no fonts loaded from Google, no analytics, no cookies, no images larger than needed. Portrait is served as WebP with a JPEG fallback; below-the-fold screenshots are lazy-loaded with explicit dimensions.
 - Dark and light themes meet contrast targets for body text and accent text; the lime accent is used as a fill with dark ink, and the deeper olive `--accent-text` is used for text on the light theme.
 
-Tested locally with Chromium (Edge) at 1440 × 900, 768 × 1024 and 390 × 844, dark and light themes, keyboard navigation, reduced motion and JavaScript-disabled modes. The current Playwright suite runs **130 checks and passes 130/130**, covering asset loading, anchors, external-link safety, the View résumé button, the four languages, the two education cards, JSON-LD, project filters and counts, modal behaviour for the featured and compact projects, the contact form, copy-to-clipboard, mobile menu focus trap, tablet layout, the certifications section and absence of the removed content.
+Tested locally with Chromium (Edge) at 1440 × 900, 768 × 1024 and 390 × 844, dark and light themes, keyboard navigation, reduced motion and JavaScript-disabled modes. The current Playwright suite runs **131 checks and passes 131/131**, covering asset loading, anchors, external-link safety, the View résumé button, the four languages, the two education cards, JSON-LD, project filters and counts, modal behaviour for the featured and compact projects, the contact form, copy-to-clipboard, mobile menu focus trap, tablet layout, the certifications section, the inline brand mark and absence of the removed content.
 
 ---
 
