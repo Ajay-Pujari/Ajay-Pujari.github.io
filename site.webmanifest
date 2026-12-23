@@ -1,0 +1,14 @@
+{
+  "name": "Ajay Pujari — Portfolio",
+  "short_name": "Ajay Pujari",
+  "description": "AI, Data Science & Full-Stack Automation Engineer. B.Tech Data Science student building applied ML, full-stack tools and workflow automations.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07090c",
+  "theme_color": "#07090c",
+  "icons": [
+    { "src": "assets/img/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "assets/img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ]
+}

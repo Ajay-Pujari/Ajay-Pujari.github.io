@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found — Ajay Pujari</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#07090c">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>
+    try { document.documentElement.dataset.theme = localStorage.getItem('ap-theme') === 'light' ? 'light' : 'dark'; } catch (e) {}
+  </script>
+  <style>
+    .notfound { min-height: 100svh; display: grid; place-items: center; padding: 40px var(--gutter); text-align: center; }
+    .notfound__inner { max-width: 640px; display: grid; justify-items: center; gap: 18px; }
+    .notfound__code { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--accent-text); }
+    .notfound__title { font-family: var(--font-display); font-weight: 400; font-size: clamp(3.5rem, 10vw, 7rem); line-height: 0.9; letter-spacing: -0.03em; }
+    .notfound__title em { color: var(--accent-text); }
+    .notfound__copy { max-width: 42ch; color: var(--muted); font-size: 0.96rem; line-height: 1.7; }
+    .notfound__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <main class="notfound">
+    <div class="notfound__inner">
+      <span class="notfound__code">Error 404</span>
+      <h1 class="notfound__title">Wrong <em>turn.</em></h1>
+      <p class="notfound__copy">This page doesn't exist — but the work, skills and contact details are all on the main page.</p>
+      <div class="notfound__actions">
+        <a class="btn btn--primary" href="./">Back to the portfolio</a>
+        <a class="btn btn--ghost" href="mailto:ajaypujari170@gmail.com">Email Ajay</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
